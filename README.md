@@ -59,6 +59,7 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+<img width="947" height="795" alt="image" src="https://github.com/user-attachments/assets/1dda0a0d-6a5b-4c86-9e75-57b8dbe61850" />
 
 
 
@@ -67,6 +68,7 @@ Create detailed charts that…
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
+<img width="951" height="827" alt="image" src="https://github.com/user-attachments/assets/f9e2aee6-c10b-4d95-b50f-99272a78dbfb" />
 
 
 
@@ -79,6 +81,7 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
+<img width="942" height="532" alt="image" src="https://github.com/user-attachments/assets/3b85b4a2-b6fb-491e-af16-5e48b219f235" />
 
 
 
