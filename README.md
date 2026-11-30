@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040364
+# Name: Sandya S
+# Date: 30/11/26
 
 
 # AIM:
@@ -39,6 +39,7 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="1095" height="752" alt="image" src="https://github.com/user-attachments/assets/1d4c39e6-ba38-40ba-9204-c34ac1f36435" />
 
 
 
@@ -85,6 +86,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+
 # ACTIVITY DIAGRAM:
 
 The Unified Modeling Language includes several subsets of diagrams, including structure diagrams, interaction diagrants, and behavior diagrams. Activity diagrams, along with use case and state machine diagrams, are considered behavior diagrams because they describe what must happen in the system being modeled.
@@ -97,7 +99,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
-
+<img width="1087" height="757" alt="image" src="https://github.com/user-attachments/assets/0a1c2b57-11d4-4a6e-85fd-397c931dfee8" />
 
 
 
@@ -118,6 +120,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1097" height="912" alt="image" src="https://github.com/user-attachments/assets/047d90d6-704b-45b1-ac0c-37c63e4f4f6e" />
 
 
 
